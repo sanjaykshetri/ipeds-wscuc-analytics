@@ -1,0 +1,717 @@
+unitid,institution,state,sector_code,level_code,sector,level,enrollment_total,grad_rate_150
+108232,Academy of Art University,CA,3,1,"Private for-profit, 4-year",4-year,6786.0,100.0
+108269,Academy of Chinese Culture and Health Sciences,CA,2,1,"Private nonprofit, 4-year",4-year,111.0,
+108667,College of Alameda,CA,4,2,"Public, 2-year",2-year,5673.0,100.0
+108807,Allan Hancock College,CA,4,2,"Public, 2-year",2-year,10329.0,100.0
+108852,American Academy of Dramatic Arts-Los Angeles,CA,5,2,"Private nonprofit, 2-year",2-year,220.0,89.0
+108861,Berkeley School of Theology,CA,2,1,"Private nonprofit, 4-year",4-year,88.0,
+108870,American Film Institute Conservatory,CA,2,1,"Private nonprofit, 4-year",4-year,423.0,
+108977,American Beauty College,CA,9,3,Other/Unknown,Other/Unknown,234.0,
+109040,American Career College-Los Angeles,CA,6,2,"Private for-profit, 2-year",2-year,1969.0,100.0
+109086,American Conservatory Theater,CA,2,1,"Private nonprofit, 4-year",4-year,,
+109208,American River College,CA,4,2,"Public, 2-year",2-year,27422.0,100.0
+109350,Antelope Valley Community College District,CA,1,1,"Public, 4-year",4-year,11840.0,100.0
+109651,Art Center College of Design,CA,2,1,"Private nonprofit, 4-year",4-year,2420.0,100.0
+109721,Associated Technical College-Los Angeles,CA,9,3,Other/Unknown,Other/Unknown,202.0,
+109730,Associated Technical College-San Diego,CA,9,3,Other/Unknown,Other/Unknown,94.0,
+109785,Azusa Pacific University,CA,2,1,"Private nonprofit, 4-year",4-year,7169.0,100.0
+109819,Bakersfield College,CA,1,1,"Public, 4-year",4-year,26873.0,100.0
+109907,Barstow Community College,CA,4,2,"Public, 2-year",2-year,2884.0,100.0
+109934,Bellus Academy-Chula Vista,CA,6,2,"Private for-profit, 2-year",2-year,398.0,24.0
+110060,Bethesda University,CA,2,1,"Private nonprofit, 4-year",4-year,264.0,23.0
+110097,Biola University,CA,2,1,"Private nonprofit, 4-year",4-year,5387.0,100.0
+110194,Brownson Technical School,CA,9,3,Other/Unknown,Other/Unknown,264.0,
+110246,Butte College,CA,4,2,"Public, 2-year",2-year,9362.0,100.0
+110316,California Institute of Integral Studies,CA,2,1,"Private nonprofit, 4-year",4-year,2145.0,
+110334,Cabrillo College,CA,4,2,"Public, 2-year",2-year,9149.0,100.0
+110361,California Baptist University,CA,2,1,"Private nonprofit, 4-year",4-year,11495.0,100.0
+110370,California College of the Arts,CA,2,1,"Private nonprofit, 4-year",4-year,1501.0,100.0
+110398,University of California-Hastings College of Law,CA,1,1,"Public, 4-year",4-year,1193.0,
+110404,California Institute of Technology,CA,2,1,"Private nonprofit, 4-year",4-year,2401.0,100.0
+110413,California Lutheran University,CA,2,1,"Private nonprofit, 4-year",4-year,3615.0,100.0
+110422,California Polytechnic State University-San Luis Obispo,CA,1,1,"Public, 4-year",4-year,22000.0,100.0
+110468,Alliant International University-San Diego,CA,3,1,"Private for-profit, 4-year",4-year,3599.0,
+110486,California State University-Bakersfield,CA,1,1,"Public, 4-year",4-year,9613.0,100.0
+110495,California State University-Stanislaus,CA,1,1,"Public, 4-year",4-year,10154.0,100.0
+110501,California State University-Chancellors Office,CA,0,1,Other/Unknown,4-year,,
+110510,California State University-San Bernardino,CA,1,1,"Public, 4-year",4-year,19803.0,100.0
+110529,California State Polytechnic University-Pomona,CA,1,1,"Public, 4-year",4-year,27503.0,100.0
+110538,California State University-Chico,CA,1,1,"Public, 4-year",4-year,14183.0,100.0
+110547,California State University-Dominguez Hills,CA,1,1,"Public, 4-year",4-year,16426.0,100.0
+110556,California State University-Fresno,CA,1,1,"Public, 4-year",4-year,23999.0,100.0
+110565,California State University-Fullerton,CA,1,1,"Public, 4-year",4-year,40386.0,100.0
+110574,California State University-East Bay,CA,1,1,"Public, 4-year",4-year,13673.0,100.0
+110583,California State University-Long Beach,CA,1,1,"Public, 4-year",4-year,38973.0,100.0
+110592,California State University-Los Angeles,CA,1,1,"Public, 4-year",4-year,26460.0,100.0
+110608,California State University-Northridge,CA,1,1,"Public, 4-year",4-year,37579.0,100.0
+110617,California State University-Sacramento,CA,1,1,"Public, 4-year",4-year,31818.0,100.0
+110635,University of California-Berkeley,CA,1,1,"Public, 4-year",4-year,45307.0,100.0
+110644,University of California-Davis,CA,1,1,"Public, 4-year",4-year,39679.0,100.0
+110653,University of California-Irvine,CA,1,1,"Public, 4-year",4-year,35937.0,100.0
+110662,University of California-Los Angeles,CA,1,1,"Public, 4-year",4-year,46430.0,100.0
+110671,University of California-Riverside,CA,1,1,"Public, 4-year",4-year,26809.0,100.0
+110680,University of California-San Diego,CA,1,1,"Public, 4-year",4-year,42006.0,100.0
+110699,University of California-San Francisco,CA,1,1,"Public, 4-year",4-year,3140.0,
+110705,University of California-Santa Barbara,CA,1,1,"Public, 4-year",4-year,26420.0,100.0
+110714,University of California-Santa Cruz,CA,1,1,"Public, 4-year",4-year,19478.0,100.0
+110778,Sofia University,CA,3,1,"Private for-profit, 4-year",4-year,948.0,
+110875,California Beauty School,CA,9,3,Other/Unknown,Other/Unknown,55.0,
+110918,California Christian College,CA,2,1,"Private nonprofit, 4-year",4-year,13.0,1.0
+111045,Haven University,CA,2,1,"Private nonprofit, 4-year",4-year,80.0,
+111054,California Hair Design Academy,CA,9,3,Other/Unknown,Other/Unknown,144.0,
+111081,California Institute of the Arts,CA,2,1,"Private nonprofit, 4-year",4-year,1440.0,100.0
+111188,California State University Maritime Academy,CA,1,1,"Public, 4-year",4-year,849.0,100.0
+111391,California Western School of Law,CA,2,1,"Private nonprofit, 4-year",4-year,623.0,
+111434,Canada College,CA,4,2,"Public, 2-year",2-year,5388.0,100.0
+111461,College of the Canyons,CA,4,2,"Public, 2-year",2-year,18075.0,100.0
+111513,Career Academy of Beauty,CA,9,3,Other/Unknown,Other/Unknown,205.0,
+111638,Casa Loma College-Los Angeles,CA,2,1,"Private nonprofit, 4-year",4-year,415.0,79.0
+111708,CET-San Diego,CA,8,3,Other/Unknown,Other/Unknown,196.0,
+111717,CET-San Jose,CA,8,3,Other/Unknown,Other/Unknown,183.0,
+111726,CET-El Centro,CA,8,3,Other/Unknown,Other/Unknown,148.0,
+111744,CET-Colton,CA,8,3,Other/Unknown,Other/Unknown,96.0,
+111762,CET-Watsonville,CA,8,3,Other/Unknown,Other/Unknown,103.0,
+111799,CET-Salinas,CA,8,3,Other/Unknown,Other/Unknown,157.0,
+111887,Cerritos College,CA,4,2,"Public, 2-year",2-year,19469.0,100.0
+111896,Cerro Coso Community College,CA,4,2,"Public, 2-year",2-year,4919.0,100.0
+111920,Chabot College,CA,4,2,"Public, 2-year",2-year,10736.0,100.0
+111939,Chaffey College,CA,4,2,"Public, 2-year",2-year,19238.0,100.0
+111948,Chapman University,CA,2,1,"Private nonprofit, 4-year",4-year,10014.0,100.0
+111966,Charles R Drew University of Medicine and Science,CA,2,1,"Private nonprofit, 4-year",4-year,777.0,
+112075,Concordia University-Irvine,CA,2,1,"Private nonprofit, 4-year",4-year,3744.0,100.0
+112084,San Diego Christian College,CA,2,1,"Private nonprofit, 4-year",4-year,355.0,49.0
+112127,Church Divinity School of the Pacific,CA,2,1,"Private nonprofit, 4-year",4-year,64.0,
+112172,Citrus College,CA,4,2,"Public, 2-year",2-year,9975.0,100.0
+112181,Citrus Heights Beauty College,CA,9,3,Other/Unknown,Other/Unknown,143.0,
+112190,City College of San Francisco,CA,4,2,"Public, 2-year",2-year,16134.0,100.0
+112251,Claremont Graduate University,CA,2,1,"Private nonprofit, 4-year",4-year,1903.0,
+112260,Claremont McKenna College,CA,2,1,"Private nonprofit, 4-year",4-year,1389.0,100.0
+112288,Milan Institute-Visalia,CA,9,3,Other/Unknown,Other/Unknown,489.0,
+112367,Clovis Adult Education,CA,7,3,Other/Unknown,Other/Unknown,210.0,
+112376,Coast Community College District Office,CA,0,2,Other/Unknown,2-year,,
+112385,Coastline Community College,CA,4,2,"Public, 2-year",2-year,8077.0,100.0
+112394,University of Silicon Valley,CA,3,1,"Private for-profit, 4-year",4-year,390.0,100.0
+112455,Coba Academy,CA,9,3,Other/Unknown,Other/Unknown,111.0,
+112525,Western University of Health Sciences,CA,2,1,"Private nonprofit, 4-year",4-year,3724.0,
+112561,Columbia College,CA,4,2,"Public, 2-year",2-year,2349.0,100.0
+112570,Columbia College Hollywood,CA,2,1,"Private nonprofit, 4-year",4-year,291.0,100.0
+112686,Compton College,CA,4,2,"Public, 2-year",2-year,4082.0,100.0
+112817,Contra Costa Community College District Office,CA,0,2,Other/Unknown,2-year,,
+112826,Contra Costa College,CA,4,2,"Public, 2-year",2-year,5832.0,100.0
+113096,Cosumnes River College,CA,4,2,"Public, 2-year",2-year,13294.0,100.0
+113111,Crafton Hills College,CA,4,2,"Public, 2-year",2-year,5113.0,100.0
+113193,Cuesta College,CA,4,2,"Public, 2-year",2-year,9908.0,100.0
+113218,Cuyamaca College,CA,4,2,"Public, 2-year",2-year,8043.0,100.0
+113236,Cypress College,CA,1,1,"Public, 4-year",4-year,13523.0,100.0
+113333,De Anza College,CA,4,2,"Public, 2-year",2-year,16335.0,100.0
+113449,International School of Beauty Inc,CA,9,3,Other/Unknown,Other/Unknown,186.0,
+113537,Dell'Arte International School of Physical Theatre,CA,8,3,Other/Unknown,Other/Unknown,8.0,
+113573,College of the Desert,CA,4,2,"Public, 2-year",2-year,10382.0,100.0
+113582,Design Institute of San Diego,CA,3,1,"Private for-profit, 4-year",4-year,101.0,4.0
+113616,Dharma Realm Buddhist University,CA,2,1,"Private nonprofit, 4-year",4-year,,1.0
+113634,Diablo Valley College,CA,4,2,"Public, 2-year",2-year,16097.0,100.0
+113698,Dominican University of California,CA,2,1,"Private nonprofit, 4-year",4-year,1877.0,100.0
+113704,Dominican School of Philosophy & Theology,CA,2,1,"Private nonprofit, 4-year",4-year,62.0,
+113856,East Los Angeles College,CA,4,2,"Public, 2-year",2-year,27855.0,100.0
+113980,El Camino Community College District,CA,4,2,"Public, 2-year",2-year,19944.0,100.0
+114114,Emperor's College of Traditional Oriental Medicine,CA,3,1,"Private for-profit, 4-year",4-year,198.0,
+114123,Empire College,CA,3,1,"Private for-profit, 4-year",4-year,78.0,51.0
+114266,Evergreen Valley College,CA,4,2,"Public, 2-year",2-year,7952.0,100.0
+114354,FIDM-Fashion Institute of Design & Merchandising,CA,3,1,"Private for-profit, 4-year",4-year,1814.0,100.0
+114433,Feather River Community College District,CA,1,1,"Public, 4-year",4-year,1383.0,100.0
+114460,Federico Beauty Institute,CA,9,3,Other/Unknown,Other/Unknown,293.0,
+114549,Fielding Graduate University,CA,2,1,"Private nonprofit, 4-year",4-year,1000.0,
+114585,Five Branches University,CA,3,1,"Private for-profit, 4-year",4-year,335.0,
+114637,Redondo Beach Beauty College,CA,9,3,Other/Unknown,Other/Unknown,78.0,
+114716,Foothill College,CA,1,1,"Public, 4-year",4-year,12434.0,100.0
+114734,Franciscan School of Theology,CA,2,1,"Private nonprofit, 4-year",4-year,66.0,
+114761,Fredrick and Charles Beauty College,CA,9,3,Other/Unknown,Other/Unknown,72.0,
+114789,Fresno City College,CA,4,2,"Public, 2-year",2-year,22609.0,100.0
+114813,Fresno Pacific University,CA,2,1,"Private nonprofit, 4-year",4-year,3032.0,100.0
+114831,Foothill-De Anza Community College District,CA,0,1,Other/Unknown,4-year,,
+114840,Fuller Theological Seminary,CA,2,1,"Private nonprofit, 4-year",4-year,2089.0,
+114859,Fullerton College,CA,4,2,"Public, 2-year",2-year,18370.0,100.0
+114938,Gavilan College,CA,4,2,"Public, 2-year",2-year,4561.0,100.0
+114947,Gemological Institute of America-Carlsbad,CA,8,3,Other/Unknown,Other/Unknown,154.0,
+115001,Glendale Community College,CA,4,2,"Public, 2-year",2-year,10658.0,100.0
+115010,Glendale Career College,CA,3,1,"Private for-profit, 4-year",4-year,661.0,100.0
+115083,Golden Gate University,CA,2,1,"Private nonprofit, 4-year",4-year,2661.0,
+115126,Golden West College,CA,4,2,"Public, 2-year",2-year,10053.0,100.0
+115214,Graduate Theological Union,CA,2,1,"Private nonprofit, 4-year",4-year,172.0,
+115287,Grossmont-Cuyamaca Community College District,CA,0,2,Other/Unknown,2-year,,
+115296,Grossmont College,CA,4,2,"Public, 2-year",2-year,12862.0,100.0
+115357,Salon Success Academy-Riverside,CA,9,3,Other/Unknown,Other/Unknown,171.0,
+115393,Hartnell College,CA,4,2,"Public, 2-year",2-year,8892.0,100.0
+115409,Harvey Mudd College,CA,2,1,"Private nonprofit, 4-year",4-year,922.0,100.0
+115658,Hilltop Beauty School,CA,9,3,Other/Unknown,Other/Unknown,102.0,
+115728,Holy Names University,CA,2,1,"Private nonprofit, 4-year",4-year,959.0,95.0
+115746,Pacifica Graduate Institute,CA,3,1,"Private for-profit, 4-year",4-year,851.0,
+115755,California State Polytechnic University-Humboldt,CA,1,1,"Public, 4-year",4-year,6025.0,100.0
+115773,Humphreys University-Stockton and Modesto Campuses,CA,2,1,"Private nonprofit, 4-year",4-year,393.0,8.0
+115861,Imperial Valley College,CA,4,2,"Public, 2-year",2-year,7747.0,100.0
+115931,Institute for Business and Technology,CA,6,2,"Private for-profit, 2-year",2-year,614.0,100.0
+116226,Interior Designers Institute,CA,3,1,"Private for-profit, 4-year",4-year,96.0,1.0
+116350,International School of Cosmetology,CA,9,3,Other/Unknown,Other/Unknown,116.0,
+116439,Irvine Valley College,CA,4,2,"Public, 2-year",2-year,10464.0,100.0
+116563,Bellus Academy-El Cajon,CA,6,2,"Private for-profit, 2-year",2-year,187.0,25.0
+116846,American Jewish University,CA,2,1,"Private nonprofit, 4-year",4-year,108.0,4.0
+117052,Reedley College,CA,4,2,"Public, 2-year",2-year,7086.0,100.0
+117104,Life Pacific University,CA,2,1,"Private nonprofit, 4-year",4-year,500.0,60.0
+117140,University of La Verne,CA,2,1,"Private nonprofit, 4-year",4-year,5662.0,100.0
+117168,Laguna College of Art and Design,CA,2,1,"Private nonprofit, 4-year",4-year,760.0,84.0
+117195,Lake Tahoe Community College,CA,4,2,"Public, 2-year",2-year,2519.0,95.0
+117238,Lancaster Beauty School,CA,9,3,Other/Unknown,Other/Unknown,66.0,
+117247,Laney College,CA,4,2,"Public, 2-year",2-year,9653.0,100.0
+117274,Lassen Community College,CA,4,2,"Public, 2-year",2-year,1694.0,100.0
+117283,Latin American Bible Institute,CA,2,1,"Private nonprofit, 4-year",4-year,45.0,19.0
+117520,Life Chiropractic College West,CA,2,1,"Private nonprofit, 4-year",4-year,587.0,
+117557,Lincoln University,CA,2,1,"Private nonprofit, 4-year",4-year,377.0,16.0
+117575,Southern California Seminary,CA,2,1,"Private nonprofit, 4-year",4-year,153.0,1.0
+117627,La Sierra University,CA,2,1,"Private nonprofit, 4-year",4-year,1614.0,100.0
+117636,Loma Linda University,CA,2,1,"Private nonprofit, 4-year",4-year,4280.0,
+117645,Long Beach City College,CA,4,2,"Public, 2-year",2-year,22402.0,100.0
+117672,Southern California University of Health Sciences,CA,2,1,"Private nonprofit, 4-year",4-year,1636.0,2.0
+117681,Los Angeles Community College District Office,CA,0,1,Other/Unknown,4-year,,
+117690,Los Angeles Harbor College,CA,4,2,"Public, 2-year",2-year,7384.0,100.0
+117706,Los Angeles Pierce College,CA,4,2,"Public, 2-year",2-year,15372.0,100.0
+117715,Los Angeles Southwest College,CA,4,2,"Public, 2-year",2-year,4913.0,100.0
+117724,Los Angeles Trade Technical College,CA,4,2,"Public, 2-year",2-year,10377.0,100.0
+117733,Los Angeles Valley College,CA,4,2,"Public, 2-year",2-year,15037.0,100.0
+117751,The Master's University and Seminary,CA,2,1,"Private nonprofit, 4-year",4-year,2606.0,100.0
+117788,Los Angeles City College,CA,4,2,"Public, 2-year",2-year,13199.0,100.0
+117803,Los Angeles County College of Nursing and Allied Health,CA,4,2,"Public, 2-year",2-year,195.0,
+117867,Los Angeles Mission College,CA,4,2,"Public, 2-year",2-year,9283.0,100.0
+117894,Los Medanos College,CA,4,2,"Public, 2-year",2-year,7791.0,100.0
+117900,Los Rios Community College District Office,CA,0,2,Other/Unknown,2-year,,
+117946,Loyola Marymount University,CA,2,1,"Private nonprofit, 4-year",4-year,10165.0,100.0
+117955,Lu Ross Academy,CA,9,3,Other/Unknown,Other/Unknown,263.0,
+118134,Lyle's College of Beauty,CA,9,3,Other/Unknown,Other/Unknown,90.0,
+118143,Lyle's College of  Beauty,CA,9,3,Other/Unknown,Other/Unknown,88.0,
+118161,Lytles Redwood Empire Beauty College,CA,9,3,Other/Unknown,Other/Unknown,117.0,
+118198,MTI College,CA,6,2,"Private for-profit, 2-year",2-year,952.0,100.0
+118347,College of Marin,CA,4,2,"Public, 2-year",2-year,4283.0,100.0
+118541,Marymount California University,CA,2,1,"Private nonprofit, 4-year",4-year,,
+118684,Mendocino College,CA,4,2,"Public, 2-year",2-year,3554.0,100.0
+118693,Menlo College,CA,2,1,"Private nonprofit, 4-year",4-year,800.0,100.0
+118718,Merced College,CA,4,2,"Public, 2-year",2-year,10214.0,100.0
+118772,Merritt College,CA,4,2,"Public, 2-year",2-year,6514.0,100.0
+118888,Mills College at Northeastern University,CA,2,1,"Private nonprofit, 4-year",4-year,,
+118912,MiraCosta College,CA,1,1,"Public, 4-year",4-year,10860.0,100.0
+118930,Mission College,CA,4,2,"Public, 2-year",2-year,5747.0,100.0
+118958,Modern Beauty Academy,CA,9,3,Other/Unknown,Other/Unknown,63.0,
+118976,Modesto Junior College,CA,1,1,"Public, 4-year",4-year,16224.0,100.0
+118994,Moler Barber College,CA,9,3,Other/Unknown,Other/Unknown,398.0,
+119058,Middlebury Institute of International Studies at Monterey,CA,2,1,"Private nonprofit, 4-year",4-year,657.0,
+119067,Monterey Peninsula College,CA,4,2,"Public, 2-year",2-year,6514.0,100.0
+119137,Moorpark College,CA,4,2,"Public, 2-year",2-year,12484.0,100.0
+119164,Mt San Antonio College,CA,4,2,"Public, 2-year",2-year,26256.0,100.0
+119173,Mount Saint Mary's University,CA,2,1,"Private nonprofit, 4-year",4-year,2440.0,100.0
+119216,Mt San Jacinto Community College District,CA,4,2,"Public, 2-year",2-year,15153.0,100.0
+119270,Musicians Institute,CA,3,1,"Private for-profit, 4-year",4-year,864.0,100.0
+119331,Napa Valley College,CA,4,2,"Public, 2-year",2-year,4041.0,100.0
+119553,National Holistic Institute,CA,9,3,Other/Unknown,Other/Unknown,1198.0,
+119605,National University,CA,2,1,"Private nonprofit, 4-year",4-year,18631.0,9.0
+119678,Naval Postgraduate School,CA,1,1,"Public, 4-year",4-year,2670.0,
+119775,Newschool of Architecture and Design,CA,3,1,"Private for-profit, 4-year",4-year,294.0,36.0
+119951,North Adrian's College of Beauty Inc,CA,9,3,Other/Unknown,Other/Unknown,193.0,
+120023,North Orange County Community College District,CA,0,1,Other/Unknown,4-year,,
+120069,North-West College-Pomona,CA,9,3,Other/Unknown,Other/Unknown,333.0,
+120078,North-West College-West Covina,CA,6,2,"Private for-profit, 2-year",2-year,625.0,100.0
+120087,North-West College-Van Nuys,CA,9,3,Other/Unknown,Other/Unknown,231.0,
+120166,San Francisco Bay University,CA,2,1,"Private nonprofit, 4-year",4-year,164.0,
+120184,Notre Dame de Namur University,CA,2,1,"Private nonprofit, 4-year",4-year,201.0,100.0
+120254,Occidental College,CA,2,1,"Private nonprofit, 4-year",4-year,1942.0,100.0
+120290,Ohlone College,CA,4,2,"Public, 2-year",2-year,8358.0,100.0
+120342,Orange Coast College,CA,4,2,"Public, 2-year",2-year,16614.0,100.0
+120403,Otis College of Art and Design,CA,2,1,"Private nonprofit, 4-year",4-year,1312.0,100.0
+120421,Oxnard College,CA,4,2,"Public, 2-year",2-year,6339.0,100.0
+120537,Hope International University,CA,2,1,"Private nonprofit, 4-year",4-year,1116.0,98.0
+120661,Concorde Career College-San Diego,CA,6,2,"Private for-profit, 2-year",2-year,730.0,100.0
+120698,Palo Alto University,CA,2,1,"Private nonprofit, 4-year",4-year,1129.0,
+120768,Pacific Oaks College,CA,2,1,"Private nonprofit, 4-year",4-year,1068.0,
+120795,Pacific School of Religion,CA,2,1,"Private nonprofit, 4-year",4-year,109.0,
+120838,Pacific States University,CA,2,1,"Private nonprofit, 4-year",4-year,17.0,7.0
+120865,Pacific Union College,CA,2,1,"Private nonprofit, 4-year",4-year,870.0,100.0
+120883,University of the Pacific,CA,2,1,"Private nonprofit, 4-year",4-year,6277.0,100.0
+120953,Palo Verde College,CA,4,2,"Public, 2-year",2-year,4639.0,80.0
+120971,Palomar College,CA,4,2,"Public, 2-year",2-year,17655.0,100.0
+121044,Pasadena City College,CA,4,2,"Public, 2-year",2-year,21923.0,100.0
+121150,Pepperdine University,CA,2,1,"Private nonprofit, 4-year",4-year,10030.0,100.0
+121178,Peralta Community College System Office,CA,0,2,Other/Unknown,2-year,,
+121257,Pitzer College,CA,2,1,"Private nonprofit, 4-year",4-year,1212.0,100.0
+121275,Platt College-San Diego,CA,3,1,"Private for-profit, 4-year",4-year,69.0,30.0
+121309,Point Loma Nazarene University,CA,2,1,"Private nonprofit, 4-year",4-year,4319.0,100.0
+121345,Pomona College,CA,2,1,"Private nonprofit, 4-year",4-year,1716.0,100.0
+121363,Porterville College,CA,4,2,"Public, 2-year",2-year,4113.0,100.0
+121433,Professional Institute of Beauty,CA,9,3,Other/Unknown,Other/Unknown,119.0,
+121619,Santa Ana College,CA,1,1,"Public, 4-year",4-year,23852.0,100.0
+121628,Pardee RAND Graduate School,CA,2,1,"Private nonprofit, 4-year",4-year,126.0,
+121637,Shasta School of Cosmetology,CA,9,3,Other/Unknown,Other/Unknown,119.0,
+121691,University of Redlands,CA,2,1,"Private nonprofit, 4-year",4-year,3460.0,100.0
+121707,College of the Redwoods,CA,4,2,"Public, 2-year",2-year,4006.0,100.0
+121859,Salon Success Academy-Upland,CA,9,3,Other/Unknown,Other/Unknown,253.0,
+121868,Salon Success Academy-Corona,CA,9,3,Other/Unknown,Other/Unknown,236.0,
+121886,Rio Hondo College,CA,1,1,"Public, 4-year",4-year,16139.0,100.0
+121901,Riverside City College,CA,4,2,"Public, 2-year",2-year,19147.0,100.0
+122117,Dongguk University Los Angeles,CA,2,1,"Private nonprofit, 4-year",4-year,94.0,
+122180,Sacramento City College,CA,4,2,"Public, 2-year",2-year,17719.0,100.0
+122205,Saddleback College,CA,4,2,"Public, 2-year",2-year,16660.0,100.0
+122296,Samuel Merritt University,CA,2,1,"Private nonprofit, 4-year",4-year,1911.0,
+122320,San Diego Community College District-District Office,CA,0,1,Other/Unknown,4-year,,
+122339,San Diego City College,CA,4,2,"Public, 2-year",2-year,12144.0,100.0
+122375,San Diego Mesa College,CA,1,1,"Public, 4-year",4-year,18076.0,100.0
+122384,San Diego Miramar College,CA,4,2,"Public, 2-year",2-year,13062.0,100.0
+122409,San Diego State University,CA,1,1,"Public, 4-year",4-year,37402.0,100.0
+122436,University of San Diego,CA,2,1,"Private nonprofit, 4-year",4-year,8815.0,100.0
+122454,San Francisco Art Institute,CA,2,1,"Private nonprofit, 4-year",4-year,,
+122506,San Francisco Conservatory of Music,CA,2,1,"Private nonprofit, 4-year",4-year,437.0,54.0
+122597,San Francisco State University,CA,1,1,"Public, 4-year",4-year,25282.0,100.0
+122612,University of San Francisco,CA,2,1,"Private nonprofit, 4-year",4-year,9688.0,100.0
+122649,San Joaquin College of Law,CA,2,1,"Private nonprofit, 4-year",4-year,145.0,
+122658,San Joaquin Delta College,CA,4,2,"Public, 2-year",2-year,16168.0,100.0
+122685,San Joaquin Valley College-Visalia,CA,3,1,"Private for-profit, 4-year",4-year,2265.0,100.0
+122694,San Joaquin Valley College-Bakersfield,CA,6,2,"Private for-profit, 2-year",2-year,831.0,100.0
+122728,William Jessup University,CA,2,1,"Private nonprofit, 4-year",4-year,1624.0,100.0
+122737,San Jose-Evergreen Community College District,CA,0,2,Other/Unknown,2-year,,
+122746,San Jose City College,CA,4,2,"Public, 2-year",2-year,7561.0,100.0
+122755,San Jose State University,CA,1,1,"Public, 4-year",4-year,35751.0,100.0
+122782,San Mateo County Community College District Office,CA,0,1,Other/Unknown,4-year,,
+122791,College of San Mateo,CA,4,2,"Public, 2-year",2-year,7512.0,100.0
+122834,Santa Barbara Business College-Bakersfield,CA,3,1,"Private for-profit, 4-year",4-year,,
+122889,Santa Barbara City College,CA,4,2,"Public, 2-year",2-year,12675.0,100.0
+122931,Santa Clara University,CA,2,1,"Private nonprofit, 4-year",4-year,9178.0,100.0
+122977,Santa Monica College,CA,1,1,"Public, 4-year",4-year,22375.0,100.0
+123013,Santa Rosa Junior College,CA,4,2,"Public, 2-year",2-year,15552.0,100.0
+123095,Saybrook University,CA,2,1,"Private nonprofit, 4-year",4-year,1013.0,
+123165,Scripps College,CA,2,1,"Private nonprofit, 4-year",4-year,1099.0,100.0
+123217,College of the Sequoias,CA,4,2,"Public, 2-year",2-year,13170.0,100.0
+123280,Shasta Bible College and Graduate School,CA,2,1,"Private nonprofit, 4-year",4-year,33.0,4.0
+123299,Shasta College,CA,1,1,"Public, 4-year",4-year,7363.0,100.0
+123341,Sierra College,CA,4,2,"Public, 2-year",2-year,15766.0,100.0
+123350,Sierra College of Beauty,CA,9,3,Other/Unknown,Other/Unknown,157.0,
+123448,Trinity Law School,CA,2,1,"Private nonprofit, 4-year",4-year,382.0,
+123457,Simpson University,CA,2,1,"Private nonprofit, 4-year",4-year,874.0,100.0
+123484,College of the Siskiyous,CA,4,2,"Public, 2-year",2-year,1204.0,100.0
+123493,Charles A Jones Career and Education Center,CA,7,3,Other/Unknown,Other/Unknown,98.0,
+123509,Skyline College,CA,1,1,"Public, 4-year",4-year,8523.0,100.0
+123527,San Bernardino Valley College,CA,4,2,"Public, 2-year",2-year,10767.0,100.0
+123554,Saint Mary's College of California,CA,2,1,"Private nonprofit, 4-year",4-year,2765.0,100.0
+123563,Solano Community College,CA,1,1,"Public, 4-year",4-year,8426.0,100.0
+123572,Sonoma State University,CA,1,1,"Public, 4-year",4-year,6637.0,100.0
+123633,South Baylo University,CA,2,1,"Private nonprofit, 4-year",4-year,188.0,
+123642,South Coast College,CA,6,2,"Private for-profit, 2-year",2-year,237.0,10.0
+123651,Vanguard University of Southern California,CA,2,1,"Private nonprofit, 4-year",4-year,2256.0,100.0
+123679,Concorde Career College-Garden Grove,CA,6,2,"Private for-profit, 2-year",2-year,803.0,100.0
+123800,Southwestern College,CA,4,2,"Public, 2-year",2-year,16530.0,100.0
+123916,Starr King School for the Ministry,CA,2,1,"Private nonprofit, 4-year",4-year,85.0,
+123925,State Center Community College District,CA,0,2,Other/Unknown,2-year,,
+123943,Marshall B Ketchum University,CA,2,1,"Private nonprofit, 4-year",4-year,685.0,
+123952,Southern California Institute of Architecture,CA,2,1,"Private nonprofit, 4-year",4-year,507.0,21.0
+123961,University of Southern California,CA,2,1,"Private nonprofit, 4-year",4-year,48945.0,100.0
+123970,Southwestern Law School,CA,2,1,"Private nonprofit, 4-year",4-year,927.0,
+124113,Taft College,CA,4,2,"Public, 2-year",2-year,4508.0,100.0
+124283,Claremont School of Theology,CA,2,1,"Private nonprofit, 4-year",4-year,196.0,
+124292,Thomas Aquinas College,CA,2,1,"Private nonprofit, 4-year",4-year,516.0,87.0
+124487,Epic Bible College & Graduate School,CA,2,1,"Private nonprofit, 4-year",4-year,114.0,3.0
+124557,University of California-System Administration Central Office,CA,0,1,Other/Unknown,4-year,,
+124681,UEI College-Huntington Park,CA,9,3,Other/Unknown,Other/Unknown,1173.0,
+124706,Concorde Career College-San Bernardino,CA,6,2,"Private for-profit, 2-year",2-year,825.0,100.0
+124937,Concorde Career College-North Hollywood,CA,6,2,"Private for-profit, 2-year",2-year,676.0,1.0
+125019,Ventura County Community College System Office,CA,0,2,Other/Unknown,2-year,,
+125028,Ventura College,CA,4,2,"Public, 2-year",2-year,10559.0,100.0
+125037,The Colleges of Law at Ventura,CA,2,1,"Private nonprofit, 4-year",4-year,255.0,
+125082,Bridges Beauty College,CA,9,3,Other/Unknown,Other/Unknown,86.0,
+125091,Victor Valley College,CA,4,2,"Public, 2-year",2-year,12648.0,100.0
+125170,Berkeley City College,CA,4,2,"Public, 2-year",2-year,6122.0,100.0
+125222,West Valley Mission Community College District Office,CA,0,2,Other/Unknown,2-year,,
+125310,Waynes College of Beauty,CA,9,3,Other/Unknown,Other/Unknown,42.0,
+125462,West Hills College-Coalinga,CA,4,2,"Public, 2-year",2-year,3061.0,100.0
+125471,West Los Angeles College,CA,1,1,"Public, 4-year",4-year,8656.0,100.0
+125499,West Valley College,CA,4,2,"Public, 2-year",2-year,6513.0,100.0
+125532,Carrington College-Sacramento,CA,6,2,"Private for-profit, 2-year",2-year,1837.0,100.0
+125718,Westminster Theological Seminary in California,CA,2,1,"Private nonprofit, 4-year",4-year,101.0,
+125727,Westmont College,CA,2,1,"Private nonprofit, 4-year",4-year,1284.0,100.0
+125763,Whittier College,CA,2,1,"Private nonprofit, 4-year",4-year,1192.0,100.0
+125897,Woodbury University,CA,2,1,"Private nonprofit, 4-year",4-year,943.0,100.0
+126012,The Wright Institute,CA,2,1,"Private nonprofit, 4-year",4-year,520.0,
+126049,Thomas Jefferson School of Law,CA,2,1,"Private nonprofit, 4-year",4-year,271.0,
+126076,Yeshiva Ohr Elchonon Chabad West Coast Talmudical Seminary,CA,2,1,"Private nonprofit, 4-year",4-year,142.0,50.0
+126100,Yosemite Community College District Office,CA,0,1,Other/Unknown,4-year,,
+126119,Yuba College,CA,4,2,"Public, 2-year",2-year,5401.0,100.0
+141486,Chaminade University of Honolulu,HI,2,1,"Private nonprofit, 4-year",4-year,2369.0,100.0
+141565,University of Hawaii at Hilo,HI,1,1,"Public, 4-year",4-year,2977.0,100.0
+141574,University of Hawaii at Manoa,HI,1,1,"Public, 4-year",4-year,19074.0,100.0
+141608,Hawaii Institute of Hair Design,HI,9,3,Other/Unknown,Other/Unknown,52.0,
+141644,Hawaii Pacific University,HI,2,1,"Private nonprofit, 4-year",4-year,4876.0,100.0
+141680,Honolulu Community College,HI,4,2,"Public, 2-year",2-year,3069.0,100.0
+141796,Kapiolani Community College,HI,4,2,"Public, 2-year",2-year,5828.0,100.0
+141802,Kauai Community College,HI,4,2,"Public, 2-year",2-year,1308.0,100.0
+141811,Leeward Community College,HI,4,2,"Public, 2-year",2-year,6221.0,100.0
+141839,University of Hawaii Maui College,HI,1,1,"Public, 4-year",4-year,2472.0,100.0
+141963,University of Hawaii System Office,HI,0,1,Other/Unknown,4-year,,
+141981,University of Hawaii-West Oahu,HI,1,1,"Public, 4-year",4-year,2913.0,100.0
+141990,Windward Community College,HI,4,2,"Public, 2-year",2-year,2384.0,100.0
+154022,Ashford University,CA,3,1,"Private for-profit, 4-year",4-year,34190.0,100.0
+230047,Brigham Young University-Hawaii,HI,2,1,"Private nonprofit, 4-year",4-year,2735.0,100.0
+243744,Stanford University,CA,2,1,"Private nonprofit, 4-year",4-year,18283.0,100.0
+245838,Antioch University-Los Angeles,CA,2,1,"Private nonprofit, 4-year",4-year,867.0,
+245847,Antioch University-Santa Barbara,CA,2,1,"Private nonprofit, 4-year",4-year,279.0,
+246974,Carrington College-San Leandro Campus,CA,6,2,"Private for-profit, 2-year",2-year,403.0,100.0
+260789,Platt College-Los Angeles,CA,3,1,"Private for-profit, 4-year",4-year,667.0,100.0
+262022,Bethel Seminary-San Diego,CA,2,1,"Private nonprofit, 4-year",4-year,,
+262086,University of Massachusetts Global,CA,1,1,"Public, 4-year",4-year,8689.0,4.0
+262369,Adrian's Beauty College of Turlock,CA,9,3,Other/Unknown,Other/Unknown,97.0,
+262402,California Career School,CA,9,3,Other/Unknown,Other/Unknown,,
+262457,San Joaquin Valley College-Fresno,CA,6,2,"Private for-profit, 2-year",2-year,435.0,100.0
+365125,Palomar Institute of Cosmetology,CA,9,3,Other/Unknown,Other/Unknown,194.0,
+366289,InterCoast Colleges-Santa Ana,CA,9,3,Other/Unknown,Other/Unknown,31.0,
+366401,Las Positas College,CA,4,2,"Public, 2-year",2-year,6724.0,100.0
+366711,California State University-San Marcos,CA,1,1,"Public, 4-year",4-year,15109.0,100.0
+367954,University of St. Augustine for Health Sciences,CA,3,1,"Private for-profit, 4-year",4-year,5152.0,
+368771,Hypnosis Motivation Institute,CA,8,3,Other/Unknown,Other/Unknown,241.0,
+368832,Thanh Le College School of Cosmetology,CA,9,3,Other/Unknown,Other/Unknown,53.0,
+371690,Downey Adult School,CA,4,2,"Public, 2-year",2-year,813.0,100.0
+371830,CRU Institute of Cosmetology and Barbering,CA,9,3,Other/Unknown,Other/Unknown,112.0,
+371928,Modern Technology School,CA,6,2,"Private for-profit, 2-year",2-year,115.0,37.0
+371964,National Career Education,CA,9,3,Other/Unknown,Other/Unknown,342.0,
+372028,North-West College-Glendale,CA,9,3,Other/Unknown,Other/Unknown,128.0,
+372073,Fremont University,CA,3,1,"Private for-profit, 4-year",4-year,151.0,49.0
+372082,Pomona Unified School District Adult and Career Education,CA,7,3,Other/Unknown,Other/Unknown,103.0,
+372240,Universal College of Beauty Inc-Los Angeles 2,CA,9,3,Other/Unknown,Other/Unknown,21.0,
+377722,Bellus Academy-Poway,CA,6,2,"Private for-profit, 2-year",2-year,436.0,60.0
+377759,Capstone College,CA,9,3,Other/Unknown,Other/Unknown,151.0,
+378105,Central Coast College,CA,6,2,"Private for-profit, 2-year",2-year,446.0,75.0
+378576,Pacific College of Health and Science,CA,3,1,"Private for-profit, 4-year",4-year,989.0,32.0
+381255,CET-Coachella,CA,8,3,Other/Unknown,Other/Unknown,78.0,
+381282,CET-Oxnard,CA,8,3,Other/Unknown,Other/Unknown,81.0,
+381325,CET-Santa Maria,CA,8,3,Other/Unknown,Other/Unknown,109.0,
+382258,Mt. Diablo Adult Education-Mt. Diablo USD,CA,7,3,Other/Unknown,Other/Unknown,142.0,
+383084,Hacienda La Puente Adult Education,CA,4,2,"Public, 2-year",2-year,337.0,100.0
+383190,Hawaii Community College,HI,4,2,"Public, 2-year",2-year,2127.0,100.0
+384236,UEI College-Ontario,CA,9,3,Other/Unknown,Other/Unknown,978.0,
+384245,UEI College-Reseda,CA,9,3,Other/Unknown,Other/Unknown,711.0,
+384306,Acupuncture and Integrative Medicine College-Berkeley,CA,2,1,"Private nonprofit, 4-year",4-year,116.0,
+393524,Alhambra Beauty College,CA,9,3,Other/Unknown,Other/Unknown,,
+393649,UEI College-Gardena,CA,6,2,"Private for-profit, 2-year",2-year,1288.0,100.0
+393861,Asian-American International Beauty College,CA,9,3,Other/Unknown,Other/Unknown,463.0,
+395362,Copper Mountain Community College,CA,4,2,"Public, 2-year",2-year,1402.0,97.0
+395690,Diversified Vocational College,CA,9,3,Other/Unknown,Other/Unknown,276.0,
+397942,UEI College-Fresno,CA,9,3,Other/Unknown,Other/Unknown,1150.0,
+399212,Santiago Canyon College,CA,4,2,"Public, 2-year",2-year,11696.0,100.0
+399869,Southern California Institute of Technology,CA,3,1,"Private for-profit, 4-year",4-year,541.0,100.0
+399911,Soka University of America,CA,2,1,"Private nonprofit, 4-year",4-year,455.0,100.0
+400080,Summit College,CA,9,3,Other/Unknown,Other/Unknown,1017.0,
+400187,Advance Beauty College,CA,9,3,Other/Unknown,Other/Unknown,516.0,
+400558,Los Angeles Pacific College,CA,6,2,"Private for-profit, 2-year",2-year,57.0,
+401223,World Mission University,CA,2,1,"Private nonprofit, 4-year",4-year,424.0,3.0
+401250,Yo San University of Traditional Chinese Medicine,CA,2,1,"Private nonprofit, 4-year",4-year,107.0,
+409698,California State University-Monterey Bay,CA,1,1,"Public, 4-year",4-year,7045.0,100.0
+411684,Marian Health Careers Center-Los Angeles Campus,CA,9,3,Other/Unknown,Other/Unknown,150.0,
+413680,Spartan College of Aeronautics & Technology,CA,6,2,"Private for-profit, 2-year",2-year,336.0,1.0
+416458,Premiere Career College,CA,6,2,"Private for-profit, 2-year",2-year,126.0,75.0
+417062,Estes Institute of Cosmetology Arts and Science,CA,9,3,Other/Unknown,Other/Unknown,57.0,
+417105,Baldwin Park Adult & Community Education,CA,7,3,Other/Unknown,Other/Unknown,405.0,
+417123,Ventura Adult and Continuing Education,CA,7,3,Other/Unknown,Other/Unknown,87.0,
+419183,Central California School of Continuing Education,CA,6,2,"Private for-profit, 2-year",2-year,82.0,91.0
+420042,University of Phoenix-Hawaii,HI,3,1,"Private for-profit, 4-year",4-year,25.0,5.0
+422020,San Joaquin Valley College-Trades Education Center,CA,6,2,"Private for-profit, 2-year",2-year,229.0,85.0
+422695,Pacific College,CA,3,1,"Private for-profit, 4-year",4-year,272.0,16.0
+422835,American College of Healthcare and Technology,CA,6,2,"Private for-profit, 2-year",2-year,280.0,100.0
+428125,John Wesley International Barber and Beauty College,CA,9,3,Other/Unknown,Other/Unknown,49.0,
+428426,San Bernardino Community College District,CA,0,2,Other/Unknown,2-year,,
+431141,Institute of Technology,CA,6,2,"Private for-profit, 2-year",2-year,1299.0,1.0
+432144,South Orange County Community College District,CA,0,2,Other/Unknown,2-year,,
+432384,Platt College-Ontario,CA,3,1,"Private for-profit, 4-year",4-year,442.0,100.0
+433004,American University of Health Sciences,CA,3,1,"Private for-profit, 4-year",4-year,510.0,6.0
+433013,Career Networks Institute,CA,3,1,"Private for-profit, 4-year",4-year,714.0,22.0
+433420,California Aeronautical University,CA,3,1,"Private for-profit, 4-year",4-year,333.0,22.0
+434140,Pima Medical Institute-Chula Vista,CA,6,2,"Private for-profit, 2-year",2-year,684.0,100.0
+436429,Los Angeles Film School,CA,3,1,"Private for-profit, 4-year",4-year,5588.0,100.0
+437750,Professional Golfers Career College,CA,6,2,"Private for-profit, 2-year",2-year,90.0,46.0
+437936,Carrington College-San Jose,CA,6,2,"Private for-profit, 2-year",2-year,669.0,100.0
+438258,Carrington College-Pleasant Hill Campus,CA,6,2,"Private for-profit, 2-year",2-year,466.0,76.0
+438504,Universal Technical Institute of California Inc,CA,6,2,"Private for-profit, 2-year",2-year,1401.0,5.0
+438665,Rancho Santiago Community College District Office,CA,0,1,Other/Unknown,4-year,,
+439367,CBD College,CA,2,1,"Private nonprofit, 4-year",4-year,1214.0,100.0
+439747,My Le's Beauty College,CA,9,3,Other/Unknown,Other/Unknown,190.0,
+439871,PCI College,CA,3,1,"Private for-profit, 4-year",4-year,182.0,18.0
+440031,Keck Graduate Institute,CA,2,1,"Private nonprofit, 4-year",4-year,668.0,
+440819,Miami Ad School-San Francisco,CA,6,2,"Private for-profit, 2-year",2-year,12.0,
+441052,American Career College-Anaheim,CA,6,2,"Private for-profit, 2-year",2-year,1465.0,100.0
+441229,Smith Chason College,CA,3,1,"Private for-profit, 4-year",4-year,1640.0,100.0
+441238,Irell & Manella Graduate School of Biological Sciences at City of Hope,CA,2,1,"Private nonprofit, 4-year",4-year,,
+441256,Design's School of Cosmetology,CA,9,3,Other/Unknown,Other/Unknown,43.0,
+441937,California State University-Channel Islands,CA,1,1,"Public, 4-year",4-year,6128.0,100.0
+442240,Paul Mitchell the School-Costa Mesa,CA,9,3,Other/Unknown,Other/Unknown,405.0,
+442444,San Joaquin Valley College-Ontario,CA,6,2,"Private for-profit, 2-year",2-year,969.0,100.0
+442657,Milan Institute-Palm Desert,CA,9,3,Other/Unknown,Other/Unknown,241.0,
+442888,InterCoast Colleges-Riverside,CA,9,3,Other/Unknown,Other/Unknown,46.0,
+442930,University of Antelope Valley,CA,3,1,"Private for-profit, 4-year",4-year,517.0,100.0
+442985,California Healing Arts College,CA,9,3,Other/Unknown,Other/Unknown,263.0,
+443128,International Technological University,CA,2,1,"Private nonprofit, 4-year",4-year,,
+443207,NTMA Training Centers of Southern California,CA,8,3,Other/Unknown,Other/Unknown,98.0,
+443331,West Coast University-Los Angeles,CA,3,1,"Private for-profit, 4-year",4-year,2620.0,1.0
+443571,InterCoast Colleges-West Covina,CA,6,2,"Private for-profit, 2-year",2-year,449.0,100.0
+444130,Northcentral University,CA,2,1,"Private nonprofit, 4-year",4-year,11578.0,
+444219,Folsom Lake College,CA,4,2,"Public, 2-year",2-year,8796.0,100.0
+444325,ATI College-Whittier,CA,3,1,"Private for-profit, 4-year",4-year,114.0,
+444361,ATA College,CA,6,2,"Private for-profit, 2-year",2-year,54.0,83.0
+444510,CES College,CA,8,3,Other/Unknown,Other/Unknown,77.0,
+444529,Stellar Career College,CA,9,3,Other/Unknown,Other/Unknown,27.0,
+444699,Institute of Clinical Acupuncture & Oriental Med,HI,3,1,"Private for-profit, 4-year",4-year,59.0,
+445188,University of California-Merced,CA,1,1,"Public, 4-year",4-year,9103.0,100.0
+445364,North-West College-Riverside,CA,6,2,"Private for-profit, 2-year",2-year,620.0,100.0
+446093,Sutter County Career Training Center,CA,9,3,Other/Unknown,Other/Unknown,56.0,
+446118,Career Care Institute,CA,6,2,"Private for-profit, 2-year",2-year,579.0,100.0
+446163,Community Christian College,CA,5,2,"Private nonprofit, 2-year",2-year,485.0,64.0
+446385,Los Angeles College of Music,CA,3,1,"Private for-profit, 4-year",4-year,239.0,43.0
+446561,Stanbridge University,CA,3,1,"Private for-profit, 4-year",4-year,2259.0,100.0
+447050,United States University,CA,3,1,"Private for-profit, 4-year",4-year,2790.0,
+447351,San Joaquin Valley College-Modesto,CA,6,2,"Private for-profit, 2-year",2-year,556.0,100.0
+447458,SAE Expression College,CA,3,1,"Private for-profit, 4-year",4-year,,
+447607,UEI College-Chula Vista,CA,9,3,Other/Unknown,Other/Unknown,1513.0,
+447616,UEI College-West Covina,CA,9,3,Other/Unknown,Other/Unknown,1208.0,
+447713,California Career College,CA,6,2,"Private for-profit, 2-year",2-year,150.0,36.0
+447722,Palladium Technical Academy Inc,CA,9,3,Other/Unknown,Other/Unknown,38.0,
+447731,Los Angeles College of Aesthetics,CA,9,3,Other/Unknown,Other/Unknown,93.0,
+447759,National Polytechnic College,CA,6,2,"Private for-profit, 2-year",2-year,263.0,19.0
+447768,American Career College-Ontario,CA,6,2,"Private for-profit, 2-year",2-year,1639.0,100.0
+447777,Asher College,CA,6,2,"Private for-profit, 2-year",2-year,802.0,12.0
+447795,American Institute of Massage Therapy,CA,9,3,Other/Unknown,Other/Unknown,20.0,
+447801,University of East-West Medicine,CA,3,1,"Private for-profit, 4-year",4-year,93.0,
+447810,Blake Austin College,CA,9,3,Other/Unknown,Other/Unknown,18.0,
+447953,SUM Bible College and Theological Seminary,CA,2,1,"Private nonprofit, 4-year",4-year,662.0,100.0
+448372,San Joaquin Valley College-Rancho Cordova,CA,6,2,"Private for-profit, 2-year",2-year,189.0,31.0
+448381,San Joaquin Valley College-Central Administrative Office,CA,0,1,Other/Unknown,4-year,,
+448433,Universal Technical Institute of Northern California Inc,CA,6,2,"Private for-profit, 2-year",2-year,1140.0,3.0
+448594,West Hills College-Lemoore,CA,4,2,"Public, 2-year",2-year,3845.0,100.0
+448637,West Hills Community College District,CA,0,2,Other/Unknown,2-year,,
+448895,Milan Institute-Clovis,CA,9,3,Other/Unknown,Other/Unknown,561.0,
+449357,Beaumont Adult School,CA,7,3,Other/Unknown,Other/Unknown,81.0,
+449384,Gnomon,CA,3,1,"Private for-profit, 4-year",4-year,539.0,6.0
+449393,Coachella Valley Beauty College,CA,9,3,Other/Unknown,Other/Unknown,120.0,
+449445,Valley College of Medical Careers,CA,6,2,"Private for-profit, 2-year",2-year,70.0,56.0
+449870,University of the West,CA,2,1,"Private nonprofit, 4-year",4-year,164.0,20.0
+449968,Paul Mitchell the School-San Diego,CA,9,3,Other/Unknown,Other/Unknown,284.0,
+449986,Paul Mitchell the School-Sherman Oaks,CA,9,3,Other/Unknown,Other/Unknown,263.0,
+450696,Carrington College-Stockton,CA,6,2,"Private for-profit, 2-year",2-year,412.0,1.0
+450702,Carrington College-Citrus Heights,CA,6,2,"Private for-profit, 2-year",2-year,34.0,81.0
+450960,Healthcare Career College,CA,6,2,"Private for-profit, 2-year",2-year,326.0,100.0
+450988,Coastline Beauty College,CA,9,3,Other/Unknown,Other/Unknown,195.0,
+454546,Milan Institute of Cosmetology-Vacaville,CA,9,3,Other/Unknown,Other/Unknown,169.0,
+454698,Mayfield College,CA,6,2,"Private for-profit, 2-year",2-year,304.0,100.0
+454722,Academy of Esthetics and Cosmetology,CA,9,3,Other/Unknown,Other/Unknown,21.0,
+454759,Borner's Barber College,CA,9,3,Other/Unknown,Other/Unknown,38.0,
+454768,Paul Mitchell the School-Pasadena,CA,9,3,Other/Unknown,Other/Unknown,215.0,
+454777,San Francisco Institute of Esthetics & Cosmetology Inc,CA,9,3,Other/Unknown,Other/Unknown,213.0,
+454786,Laurus College,CA,3,1,"Private for-profit, 4-year",4-year,641.0,82.0
+454795,Healing Hands School of Holistic Health,CA,9,3,Other/Unknown,Other/Unknown,254.0,
+454801,Career Development Institute Inc,CA,9,3,Other/Unknown,Other/Unknown,176.0,
+455433,The Chicago School of Professional Psychology at Anaheim,CA,2,1,"Private nonprofit, 4-year",4-year,500.0,
+455512,Woodland Community College,CA,4,2,"Public, 2-year",2-year,3441.0,100.0
+455664,The Chicago School of Professional Psychology at Los Angeles,CA,2,1,"Private nonprofit, 4-year",4-year,3326.0,
+455734,California Nurses Educational Institute,CA,6,2,"Private for-profit, 2-year",2-year,205.0,100.0
+455761,Paul Mitchell the School-Sacramento,CA,9,3,Other/Unknown,Other/Unknown,363.0,
+455770,Providence Christian College,CA,2,1,"Private nonprofit, 4-year",4-year,136.0,59.0
+455868,National Career College,CA,6,2,"Private for-profit, 2-year",2-year,292.0,100.0
+456588,Salon Success Academy-Fontana,CA,9,3,Other/Unknown,Other/Unknown,45.0,
+456597,Salon Success Academy-Redlands,CA,9,3,Other/Unknown,Other/Unknown,271.0,
+456852,San Joaquin Valley College-Hesperia,CA,6,2,"Private for-profit, 2-year",2-year,374.0,100.0
+457077,Milan Institute-Bakersfield,CA,9,3,Other/Unknown,Other/Unknown,432.0,
+457086,Homestead Schools,CA,2,1,"Private nonprofit, 4-year",4-year,180.0,11.0
+457208,InterCoast Colleges-Rancho Cordova,CA,9,3,Other/Unknown,Other/Unknown,120.0,
+457253,Beyond 21st Century Beauty Academy,CA,9,3,Other/Unknown,Other/Unknown,122.0,
+457271,Academy for Jewish Religion-California,CA,2,1,"Private nonprofit, 4-year",4-year,68.0,
+457299,Angeles College,CA,3,1,"Private for-profit, 4-year",4-year,369.0,50.0
+457314,Angeles Institute,CA,9,3,Other/Unknown,Other/Unknown,97.0,
+457323,Paul Mitchell the School-Temecula,CA,9,3,Other/Unknown,Other/Unknown,397.0,
+457484,Pacific Rim Christian University,HI,2,1,"Private nonprofit, 4-year",4-year,131.0,11.0
+458210,West Coast University-Orange County,CA,3,1,"Private for-profit, 4-year",4-year,4475.0,15.0
+458229,West Coast University-Ontario,CA,3,1,"Private for-profit, 4-year",4-year,2579.0,14.0
+459170,Paul Mitchell the School-Modesto,CA,9,3,Other/Unknown,Other/Unknown,292.0,
+459189,Cosmo Beauty Academy,CA,9,3,Other/Unknown,Other/Unknown,114.0,
+459198,Paul Mitchell the School-Fresno,CA,9,3,Other/Unknown,Other/Unknown,333.0,
+459204,Unitek College,CA,3,1,"Private for-profit, 4-year",4-year,4857.0,100.0
+459213,Gurnick Academy of Medical Arts,CA,3,1,"Private for-profit, 4-year",4-year,2668.0,100.0
+459231,Paul Mitchell the School-East Bay,CA,9,3,Other/Unknown,Other/Unknown,209.0,
+459727,Touro University Worldwide,CA,2,1,"Private nonprofit, 4-year",4-year,2249.0,18.0
+459736,Touro University California,CA,2,1,"Private nonprofit, 4-year",4-year,1144.0,
+460394,Moreno Valley College,CA,4,2,"Public, 2-year",2-year,9095.0,100.0
+460464,Norco College,CA,4,2,"Public, 2-year",2-year,9467.0,100.0
+460516,Milan Institute of Cosmetology-La Quinta,CA,9,3,Other/Unknown,Other/Unknown,,
+460756,Hawaii Medical College,HI,6,2,"Private for-profit, 2-year",2-year,273.0,1.0
+461148,New York Film Academy,CA,3,1,"Private for-profit, 4-year",4-year,1285.0,100.0
+461175,International College of Cosmetology,CA,9,3,Other/Unknown,Other/Unknown,200.0,
+461254,Galaxy Medical College,CA,6,2,"Private for-profit, 2-year",2-year,49.0,52.0
+461263,American Medical Sciences Center,CA,3,1,"Private for-profit, 4-year",4-year,161.0,19.0
+461333,Mauna Loa Helicopters,HI,9,3,Other/Unknown,Other/Unknown,10.0,
+461500,Santa Ana Beauty Academy,CA,9,3,Other/Unknown,Other/Unknown,31.0,
+461591,Paul Mitchell the School-Honolulu,HI,6,2,"Private for-profit, 2-year",2-year,118.0,22.0
+461607,Elite Cosmetology School,CA,9,3,Other/Unknown,Other/Unknown,90.0,
+461643,Bergin University of Canine Studies,CA,2,1,"Private nonprofit, 4-year",4-year,24.0,
+461829,Cinta Aveda Institute,CA,9,3,Other/Unknown,Other/Unknown,94.0,
+461856,Southern California Health Institute,CA,9,3,Other/Unknown,Other/Unknown,64.0,
+462062,Academy for Salon Professionals,CA,9,3,Other/Unknown,Other/Unknown,113.0,
+462336,International College of Beauty Arts & Sciences,CA,9,3,Other/Unknown,Other/Unknown,66.0,
+462354,John Paul the Great Catholic University,CA,2,1,"Private nonprofit, 4-year",4-year,300.0,74.0
+467368,Carrington College-Ontario,CA,6,2,"Private for-profit, 2-year",2-year,40.0,16.0
+468291,San Joaquin Valley College-Hanford Classroom,CA,9,3,Other/Unknown,Other/Unknown,74.0,
+468769,CET-Soledad,CA,8,3,Other/Unknown,Other/Unknown,179.0,
+468848,UEI College-Oceanside,CA,9,3,Other/Unknown,Other/Unknown,848.0,
+468909,UEI College-Garden Grove,CA,9,3,Other/Unknown,Other/Unknown,999.0,
+469957,Aveda Institute-Los Angeles,CA,9,3,Other/Unknown,Other/Unknown,24.0,
+470038,UEI College-Riverside,CA,9,3,Other/Unknown,Other/Unknown,1268.0,
+474863,Los Angeles Pacific University,CA,2,1,"Private nonprofit, 4-year",4-year,1895.0,29.0
+475176,San Joaquin Valley College-Temecula,CA,6,2,"Private for-profit, 2-year",2-year,704.0,1.0
+475228,The Colleges of Law at Santa Barbara,CA,2,1,"Private nonprofit, 4-year",4-year,76.0,
+475237,The University of America,CA,2,1,"Private nonprofit, 4-year",4-year,,
+475282,Marian Health Careers Center-Van Nuys Campus,CA,9,3,Other/Unknown,Other/Unknown,93.0,
+475635,Beverly Hills Design Institute,CA,3,1,"Private for-profit, 4-year",4-year,20.0,2.0
+475705,Annenberg School of Nursing,CA,8,3,Other/Unknown,Other/Unknown,21.0,
+476513,Flair Beauty College,CA,9,3,Other/Unknown,Other/Unknown,44.0,
+476595,Medical Allied Career Center,CA,9,3,Other/Unknown,Other/Unknown,93.0,
+476780,Diamond Beauty College,CA,9,3,Other/Unknown,Other/Unknown,95.0,
+476799,Unitek College,CA,9,3,Other/Unknown,Other/Unknown,327.0,
+479424,Unitek College,CA,9,3,Other/Unknown,Other/Unknown,289.0,
+479974,Advance Beauty Techs Academy,CA,9,3,Other/Unknown,Other/Unknown,88.0,
+479992,Brand College,CA,9,3,Other/Unknown,Other/Unknown,21.0,
+480000,Hinton Barber and Beauty College,CA,9,3,Other/Unknown,Other/Unknown,52.0,
+480019,Advanced Career Institute,CA,9,3,Other/Unknown,Other/Unknown,910.0,
+480204,Platt College-Riverside,CA,3,1,"Private for-profit, 4-year",4-year,446.0,100.0
+480471,UEI College-Stockton,CA,9,3,Other/Unknown,Other/Unknown,813.0,
+480781,California Miramar University,CA,3,1,"Private for-profit, 4-year",4-year,216.0,10.0
+481058,Grace Mission University,CA,2,1,"Private nonprofit, 4-year",4-year,342.0,12.0
+481128,Santa Ana Beauty College,CA,9,3,Other/Unknown,Other/Unknown,83.0,
+481182,Ukiah Adult School,CA,7,3,Other/Unknown,Other/Unknown,32.0,
+481191,Riverside County Office of Education-School of Career Education,CA,7,3,Other/Unknown,Other/Unknown,230.0,
+481289,Xavier College School of Nursing,CA,6,2,"Private for-profit, 2-year",2-year,88.0,32.0
+481298,Lawrence & Company College of Cosmetology,CA,9,3,Other/Unknown,Other/Unknown,60.0,
+481386,California Career Institute,CA,6,2,"Private for-profit, 2-year",2-year,339.0,
+481474,J D Academy of Salon and Spa,CA,9,3,Other/Unknown,Other/Unknown,131.0,
+481535,Sanford Burnham Prebys Medical Discovery Institute,CA,2,1,"Private nonprofit, 4-year",4-year,44.0,
+481775,San Joaquin Valley College-Lancaster,CA,6,2,"Private for-profit, 2-year",2-year,248.0,100.0
+481960,InterCoast Colleges-Fairfield,CA,9,3,Other/Unknown,Other/Unknown,172.0,
+482060,Milan Institute-Merced,CA,9,3,Other/Unknown,Other/Unknown,238.0,
+482291,UEI College-Bakersfield,CA,9,3,Other/Unknown,Other/Unknown,1358.0,
+482431,DeVry University-California,CA,3,1,"Private for-profit, 4-year",4-year,1677.0,56.0
+483009,American College of Healthcare and Technology,CA,9,3,Other/Unknown,Other/Unknown,206.0,
+483221,Learnet Academy Inc,CA,3,1,"Private for-profit, 4-year",4-year,33.0,20.0
+483230,The Fab School,CA,9,3,Other/Unknown,Other/Unknown,148.0,
+483373,Integrity College of Health,CA,3,1,"Private for-profit, 4-year",4-year,150.0,13.0
+483443,California Technical Academy,CA,9,3,Other/Unknown,Other/Unknown,,
+483878,Bay Area Medical Academy,CA,9,3,Other/Unknown,Other/Unknown,211.0,
+483957,Lawrence & Company College of Cosmetology,CA,9,3,Other/Unknown,Other/Unknown,42.0,
+484002,High Desert Medical College,CA,6,2,"Private for-profit, 2-year",2-year,1663.0,100.0
+484206,The Salon Professional Academy-San Jose,CA,9,3,Other/Unknown,Other/Unknown,233.0,
+484233,Tri-Community Adult Education,CA,4,2,"Public, 2-year",2-year,217.0,
+484367,North-West College-Anaheim,CA,6,2,"Private for-profit, 2-year",2-year,340.0,100.0
+484376,North-West College-Long Beach,CA,6,2,"Private for-profit, 2-year",2-year,533.0,100.0
+484631,University of Phoenix-California,CA,3,1,"Private for-profit, 4-year",4-year,635.0,49.0
+484844,Minerva University,CA,2,1,"Private nonprofit, 4-year",4-year,660.0,100.0
+484862,University of West Los Angeles,CA,3,1,"Private for-profit, 4-year",4-year,229.0,
+485403,High Tech High Graduate School of Education,CA,2,1,"Private nonprofit, 4-year",4-year,108.0,
+485412,Coachella Valley Beauty College-Hemet,CA,9,3,Other/Unknown,Other/Unknown,117.0,
+485467,Carrington College-Administrative Office,CA,0,2,Other/Unknown,2-year,,
+485494,Associated Barber College of San Diego,CA,9,3,Other/Unknown,Other/Unknown,115.0,
+485500,ABCO Technology,CA,6,2,"Private for-profit, 2-year",2-year,117.0,7.0
+485519,Lionel University,CA,3,1,"Private for-profit, 4-year",4-year,510.0,95.0
+485546,California Intercontinental University,CA,3,1,"Private for-profit, 4-year",4-year,506.0,
+485573,Universal Healthcare Careers College,CA,9,3,Other/Unknown,Other/Unknown,213.0,
+486123,Theatre of Arts,CA,6,2,"Private for-profit, 2-year",2-year,39.0,5.0
+486141,Westchester College of Nursing & Allied Health,CA,9,3,Other/Unknown,Other/Unknown,11.0,
+486248,ZMS The Academy,CA,9,3,Other/Unknown,Other/Unknown,122.0,
+486372,San Francisco Film School,CA,6,2,"Private for-profit, 2-year",2-year,105.0,50.0
+486433,Presidio Graduate School,CA,2,1,"Private nonprofit, 4-year",4-year,159.0,
+486488,California Jazz Conservatory,CA,2,1,"Private nonprofit, 4-year",4-year,23.0,2.0
+486497,California Barber and Beauty College,CA,9,3,Other/Unknown,Other/Unknown,71.0,
+486558,Aviation Institute of Maintenance-Fremont,CA,6,2,"Private for-profit, 2-year",2-year,240.0,29.0
+486965,Hussian College-Los Angeles,CA,3,1,"Private for-profit, 4-year",4-year,262.0,49.0
+487597,Universal Technical Institute-Southern California,CA,6,2,"Private for-profit, 2-year",2-year,1507.0,1.0
+487649,California Institute of Advanced Management,CA,2,1,"Private nonprofit, 4-year",4-year,131.0,
+487773,Butte County Regional Occupational Program,CA,7,3,Other/Unknown,Other/Unknown,29.0,
+487995,Alhambra Medical University,CA,3,1,"Private for-profit, 4-year",4-year,143.0,
+488031,Abraham Lincoln University,CA,3,1,"Private for-profit, 4-year",4-year,177.0,1.0
+488192,DeHart Technical School,CA,9,3,Other/Unknown,Other/Unknown,68.0,
+488387,Claremont Lincoln University,CA,2,1,"Private nonprofit, 4-year",4-year,220.0,
+488411,Hoss Lee Academy,CA,9,3,Other/Unknown,Other/Unknown,103.0,
+488563,California College of Music,CA,6,2,"Private for-profit, 2-year",2-year,19.0,5.0
+488572,California Health Sciences University,CA,3,1,"Private for-profit, 4-year",4-year,391.0,
+488785,University of Saint Katherine,CA,2,1,"Private nonprofit, 4-year",4-year,232.0,
+488800,Teachers College of San Joaquin,CA,1,1,"Public, 4-year",4-year,1108.0,
+488846,University of the People,CA,2,1,"Private nonprofit, 4-year",4-year,34192.0,100.0
+489201,Clovis Community College,CA,4,2,"Public, 2-year",2-year,7772.0,100.0
+489335,Institute of Buddhist Studies,CA,2,1,"Private nonprofit, 4-year",4-year,53.0,
+489353,Chamberlain University-California,CA,3,1,"Private for-profit, 4-year",4-year,597.0,
+489371,Spartan College of Aeronautics and Technology,CA,6,2,"Private for-profit, 2-year",2-year,214.0,1.0
+489858,West Coast University-Center for Graduate Studies,CA,3,1,"Private for-profit, 4-year",4-year,591.0,
+490045,Presbyterian Theological Seminary in America,CA,2,1,"Private nonprofit, 4-year",4-year,215.0,2.0
+490063,Southern States University,CA,3,1,"Private for-profit, 4-year",4-year,,
+490081,America Evangelical University,CA,2,1,"Private nonprofit, 4-year",4-year,128.0,6.0
+490124,Los Angeles Academy of Figurative Art,CA,3,1,"Private for-profit, 4-year",4-year,5.0,3.0
+490133,Westcliff University,CA,3,1,"Private for-profit, 4-year",4-year,5625.0,100.0
+490160,Sacramento Ultrasound Institute,CA,6,2,"Private for-profit, 2-year",2-year,99.0,11.0
+490197,Regan Career Institute,CA,6,2,"Private for-profit, 2-year",2-year,42.0,12.0
+490212,Baldy View Regional Occupational Program,CA,7,3,Other/Unknown,Other/Unknown,,
+490285,California Institute of Arts & Technology,CA,3,1,"Private for-profit, 4-year",4-year,356.0,64.0
+490337,My Beauty & Barber College,CA,9,3,Other/Unknown,Other/Unknown,,
+490878,Platt College-Anaheim,CA,3,1,"Private for-profit, 4-year",4-year,418.0,100.0
+491190,The Chicago School of Professional Psychology at San Diego,CA,2,1,"Private nonprofit, 4-year",4-year,139.0,
+491464,ABC Adult School,CA,7,3,Other/Unknown,Other/Unknown,193.0,
+491507,California Institute of Medical Science,CA,9,3,Other/Unknown,Other/Unknown,10.0,
+491543,San Bernardino Beauty College,CA,9,3,Other/Unknown,Other/Unknown,97.0,
+491659,ICOHS College,CA,5,2,"Private nonprofit, 2-year",2-year,163.0,100.0
+491738,IBS School of Cosmetology and Massage,HI,6,2,"Private for-profit, 2-year",2-year,63.0,42.0
+491756,Urban Barber College,CA,9,3,Other/Unknown,Other/Unknown,99.0,
+491808,Meridian University,CA,3,1,"Private for-profit, 4-year",4-year,195.0,
+491853,Princess Institute of Beauty,CA,9,3,Other/Unknown,Other/Unknown,53.0,
+491880,Independent Training & Apprenticeship Program,CA,9,3,Other/Unknown,Other/Unknown,97.0,
+491899,Victory Career College,CA,9,3,Other/Unknown,Other/Unknown,103.0,
+491950,Contra Costa Medical Career College,CA,6,2,"Private for-profit, 2-year",2-year,924.0,31.0
+492209,Reiss-Davis Graduate School,CA,2,1,"Private nonprofit, 4-year",4-year,36.0,
+492306,Escondido Adult School,CA,7,3,Other/Unknown,Other/Unknown,174.0,
+492315,Poway Adult School,CA,7,3,Other/Unknown,Other/Unknown,110.0,
+492324,Vista Adult School,CA,7,3,Other/Unknown,Other/Unknown,192.0,
+492449,Pima Medical Institute-San Marcos,CA,6,2,"Private for-profit, 2-year",2-year,611.0,100.0
+492661,California College of Barbering and Cosmetology,CA,9,3,Other/Unknown,Other/Unknown,246.0,
+492953,Salon Success Academy-West Covina,CA,9,3,Other/Unknown,Other/Unknown,107.0,
+493080,Institute of Culinary Education,CA,6,2,"Private for-profit, 2-year",2-year,362.0,
+493479,Medical Career College of Northern California,CA,9,3,Other/Unknown,Other/Unknown,18.0,
+493503,American Fitness and Nutrition Academy,CA,9,3,Other/Unknown,Other/Unknown,,
+493512,San Diego Global Knowledge University,CA,3,1,"Private for-profit, 4-year",4-year,137.0,
+493619,Young Americans College of the Performing Arts,CA,5,2,"Private nonprofit, 2-year",2-year,24.0,60.0
+493761,MIXED Institute of Cosmetology & Barber,CA,9,3,Other/Unknown,Other/Unknown,128.0,
+494357,UEI College-Sacramento,CA,9,3,Other/Unknown,Other/Unknown,965.0,
+494658,KC Beauty Academy,CA,9,3,Other/Unknown,Other/Unknown,57.0,
+494746,North-West College-San Diego,CA,3,1,"Private for-profit, 4-year",4-year,471.0,
+494940,California Arts University,CA,2,1,"Private nonprofit, 4-year",4-year,,
+495040,Makana Esthetics Wellness Academy,HI,9,3,Other/Unknown,Other/Unknown,50.0,
+495059,Oak Valley College,CA,2,1,"Private nonprofit, 4-year",4-year,45.0,13.0
+495077,Paul Mitchell the School-San Jose,CA,9,3,Other/Unknown,Other/Unknown,77.0,
+495174,Hollywood Cultural College,CA,9,3,Other/Unknown,Other/Unknown,38.0,
+495192,Alder Graduate School of Education,CA,2,1,"Private nonprofit, 4-year",4-year,322.0,
+495271,California Indian Nations College,CA,4,2,"Public, 2-year",2-year,76.0,
+495350,Paul Mitchell the School-North Tahoe,CA,9,3,Other/Unknown,Other/Unknown,22.0,
+495916,Pathways College,CA,2,1,"Private nonprofit, 4-year",4-year,,
+495925,San Joaquin Valley College-Madera,CA,9,3,Other/Unknown,Other/Unknown,68.0,
+495934,San Joaquin Valley College-Delano,CA,9,3,Other/Unknown,Other/Unknown,79.0,
+495943,San Joaquin Valley College-Atascadero,CA,9,3,Other/Unknown,Other/Unknown,14.0,
+495952,San Joaquin Valley College-Rancho Mirage,CA,6,2,"Private for-profit, 2-year",2-year,146.0,47.0
+495961,San Joaquin Valley College-Santa Maria,CA,6,2,"Private for-profit, 2-year",2-year,110.0,25.0
+495998,San Joaquin Valley College-Porterville,CA,9,3,Other/Unknown,Other/Unknown,72.0,
+496043,California University of Science and Medicine,CA,2,1,"Private nonprofit, 4-year",4-year,536.0,
+496186,California Institute of Arts & Technology-National City,CA,3,1,"Private for-profit, 4-year",4-year,166.0,
+496399,Agape College of Business and Science,CA,2,1,"Private nonprofit, 4-year",4-year,37.0,8.0
+496469,Daybreak University,CA,2,1,"Private nonprofit, 4-year",4-year,151.0,
+496627,California Northstate University,CA,3,1,"Private for-profit, 4-year",4-year,962.0,25.0
+496654,Sri Sai Krish Institute,CA,6,2,"Private for-profit, 2-year",2-year,33.0,
+496663,Riggins Urban Barber College,CA,9,3,Other/Unknown,Other/Unknown,29.0,
+497046,Madera Community College,CA,4,2,"Public, 2-year",2-year,5522.0,
+497107,University of Silicon Andhra,CA,2,1,"Private nonprofit, 4-year",4-year,228.0,
+497338,Glendale Career College-North-West College-Bakersfield,CA,6,2,"Private for-profit, 2-year",2-year,96.0,
+497435,Southern California College of Barber and Beauty,CA,9,3,Other/Unknown,Other/Unknown,76.0,
+497480,Reach University,CA,2,1,"Private nonprofit, 4-year",4-year,896.0,
+497657,Hawaii Tokai International College,HI,5,2,"Private nonprofit, 2-year",2-year,,
+497666,California University-Silicon Valley,CA,2,1,"Private nonprofit, 4-year",4-year,22.0,
+497736,American College of Healthcare and Technology-Santa Ana,CA,9,3,Other/Unknown,Other/Unknown,54.0,
+498331,San Francisco School of Massage & Bodywork,CA,9,3,Other/Unknown,Other/Unknown,127.0,
+498456,Arizona College-Ontario,CA,3,1,"Private for-profit, 4-year",4-year,210.0,
